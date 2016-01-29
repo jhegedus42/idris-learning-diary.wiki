@@ -1,1 +1,2 @@
 * [[Implicits]]
+* [[Interfaces (type classes)]]
