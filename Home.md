@@ -1,1 +1,1 @@
-* [Implicits]
+* [[Implicits]]
