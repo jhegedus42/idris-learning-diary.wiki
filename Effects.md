@@ -1,1 +1,1 @@
-`(>>=)` is created automagically by the effects library, if you create a new effect you don't need to implement bind yourself.
+Lesson 1: `(>>=)` is created automagically by the effects library, if you create a new effect you don't need to implement bind yourself.
