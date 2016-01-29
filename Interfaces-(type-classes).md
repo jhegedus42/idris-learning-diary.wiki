@@ -1,0 +1,1 @@
+In Idris it is possible to get hold of and pass around the vtable explicitly (in contrast to Haskell). 
