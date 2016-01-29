@@ -2,5 +2,5 @@
 * [[Implicits]]
 * [[Interfaces (type classes)]]
 
-## Goodies for learning
+## Good stuff
 * [[Talks]]
